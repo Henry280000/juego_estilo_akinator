@@ -1,0 +1,20 @@
+Nombre del curso: Inteligencia Artificial con Machine Learning en Java
+Periodo: 202510
+Alumno: Enrique López Cruz
+ID:00524026
+Carrera: Ingenieria en tecnologias de la informacion y negocios digitales
+Campus: UAM (Universidad Anahuac Mayab)
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+NOMBRE            | Descripcion de su proposito                                                                                                                                                                                                |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+FileManager.Java  | Maneja el almacenaje de infomracion al momento de responder asi como para poder guardar y cargar el arbol, aqui esta la funcion para ingresar un documento pero debe de estar en la misma carpeta o que se cree uno nuevo  |
+GameLogic.Java    |Aqui esta practicamente toda la logica del juego, el manejo de las preguntas, el aprendizaje y validacion de respuestas                                                                                                     |
+Main.Java         |Es el iniciador del juego y donde se crea la instancia del menu                                                                                                                                                             |
+Menu.Java         |Es donde muestra las opciones e interfaz de usuario, las primeras instrucciones para el usuario y concecta otras funciones                                                                                                  |
+Node.Java         | Es la estructura basica del arbol, donde contiene los nodos y tiene referencias sobre las respuestas de si/no                                                                                                              |
+Arbol.Java        |Crea el arbol si no exite uno previo, igual proporciona las primeras preguntas para separar entre libros y peliculas y te lleva a los primeros nodos                                                                        |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+Nota: Fue hecho en visual studio code porque tenia problemas para modificar el archivo donde se guardaban datos cuando se preguntaba y a su ves no me ejecutaba el eclipse
